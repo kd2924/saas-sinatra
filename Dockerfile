@@ -1,8 +1,7 @@
 FROM ruby:3.3.8
 
-RUN gem install bundler
+RUN gem update --system && gem install bundler -v "~> 2.5"
 
 WORKDIR /app
 
-# Default to the interactive bash shell
 CMD ["/bin/bash"]
